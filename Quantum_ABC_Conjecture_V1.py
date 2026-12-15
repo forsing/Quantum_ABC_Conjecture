@@ -94,9 +94,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99_loto_2990.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99_loto_plus_1746.csv"),
+    Path("/data/loto7_4736_k99.csv"),
+    Path("/data/loto7_4736_k99_loto_2990.csv"),
+    Path("/data/loto7_4736_k99_loto_plus_1746.csv"),
 )
 
 
@@ -3133,17 +3133,17 @@ Qiskit 12 Qubits | Mobius Inversion | Exact Mask MAP
 loto7_4736_k99.csv
 VALIDACIJA | NLL 16.54861149
 TEST       | NLL 16.54875315
-NEXT       | 07 23 24 25 31 33 39
+NEXT       | 07 x 24 y 31 z 39
 
 loto7_4736_k99_loto_2990.csv
 VALIDACIJA | NLL 16.54600960
 TEST       | NLL 16.55548027
-NEXT       | 01 02 19 25 28 34 37
+NEXT       | 01 x 19 y 28 z 37
 
 loto7_4736_k99_loto_plus_1746.csv
 VALIDACIJA | NLL 16.54141043
 TEST       | NLL 16.54161184
-NEXT       | 06 07 12 13 29 31 34
+NEXT       | 06 x 12 y 29 z 34
 
 ==================================================================
 """
